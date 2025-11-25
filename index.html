@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontaktlar Sahifasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Yangi Kontakt Qo'shish</h1>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="firstName">Ism (Majburiy):</label>
+                <input type="text" id="firstName" name="firstName" required data-capitalize>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">Familiya (Ixtiyoriy):</label>
+                <input type="text" id="lastName" name="lastName" data-capitalize>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Telefon Raqami (Majburiy):</label>
+                <input type="tel" id="phone" name="phone" placeholder="+998 XX YYY YY YY" required>
+                <small id="phone-error" class="error-message"></small>
+            </div>
+
+            <button type="submit">Kontaktni Saqlash</button>
+        </form>
+
+        <hr class="separator">
+
+        <h2>Kontaktlarni Qidirish</h2>
+        <div class="form-group">
+            <input type="text" id="search-input" placeholder="Ism yoki telefon orqali qidirish...">
+        </div>
+
+        <h2>Saqlangan Kontaktlar</h2>
+        <div id="contact-list" class="contact-list">
+            <p id="no-contacts-message">Hozircha kontaktlar mavjud emas.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
