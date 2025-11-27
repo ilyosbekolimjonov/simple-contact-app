@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function validatePhoneNumber(phone) {
         const cleaned = phone.replace(/[^\d+]/g, '')
 
-        if (cleaned.length === 9 && cleaned.startsWith('9')) return true
+        if (cleaned.length === 9 && cleaned.startsWith('9' || '5' || '2')) return true
         if (cleaned.length === 12 && cleaned.startsWith('998')) return true
         if (cleaned.length === 13 && cleaned.startsWith('+998')) return true
 
